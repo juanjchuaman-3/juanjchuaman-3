@@ -1,6 +1,6 @@
 # Juan Carlos Huamán
 
-**Economist | Investments · Capital Markets · Financial Analysis**
+**Economist | FP&A · Financial Analysis**
 
 ## Featured project
 
@@ -15,7 +15,7 @@ https://colab.research.google.com/drive/1DxTY1CbGcL4u1u5rbQM272Oah9lfUwgj?usp=sh
 
 ## About me
 
-Economist based in Lima, Peru, with experience in financial analysis, planning, reporting and data. My professional interests are investment analysis, capital markets, corporate finance and financial decision-making.
+Economist based in Lima, Peru, with experience in financial analysis, planning, reporting and data. My professional interests are financial planing and analysis, corporate finance and financial decision-making.
 
 - **Economics — UPC**
 - **Top 10 — XXVII Programa de Especialización del Mercado de Valores, SMV**
